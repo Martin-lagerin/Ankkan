@@ -1,0 +1,11 @@
+name: deepml
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - ipykernel
+  - ipywidgets
